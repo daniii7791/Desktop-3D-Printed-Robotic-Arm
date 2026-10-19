@@ -15,5 +15,5 @@ Design Overview --
 
 Project Media -- 
 
-Images, CAD Renders, and Videos will be added as progress contiunues.
+Images, CAD Renders, and Videos will be added as progress continues.
 
