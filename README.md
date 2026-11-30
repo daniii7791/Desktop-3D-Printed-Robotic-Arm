@@ -64,15 +64,16 @@ I made the end effector a separate, swappable module instead of building one fix
 
 ## Project Media
 
-Full Assembly
+**Full Assembly**
 
 <img width="604" height="709" alt="FullAssembly" src="https://github.com/user-attachments/assets/4a3af190-ba30-4dce-964b-b09683d6fb80" />
 
-Base
+**Base**
 
 <img width="682" height="590" alt="BaseRobotArm" src="https://github.com/user-attachments/assets/faad24b7-3fbd-4868-bc5e-35503dea5c9f" />
 
-Base Rotator
+**Base Rotator**
+
 <img width="706" height="672" alt="BaseRotatorRobotArm" src="https://github.com/user-attachments/assets/bc936160-cced-4388-a81d-046404f2de63" />
 
 ---
